@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 90" aria-hidden="true">
 <style>
-svg { --accent:#d9541e; --accent2:#f2a65a; }
+svg { --accent:#8fbf00; --accent2:#d4ff3a; }
 .w1 { fill:var(--accent); opacity:.85; animation: drift 14s linear infinite; }
 .w2 { fill:var(--accent2); opacity:.45; animation: drift 22s linear infinite reverse; }
 @keyframes drift { from { transform:translateX(0); } to { transform:translateX(-1280px); } }

@@ -2,7 +2,7 @@
 <title id="t">K Sai Havish</title>
 <desc id="d">Software Developer, Backend and AI Engineer, Full-Stack and Android Developer, Building KOSMOTECH.</desc>
 <style>
-svg { --bg:#0d1117; --ink:#f0f3f6; --muted:#9198a1; --accent:#ff7b42; --accent2:#ffb36b;
+svg { --bg:#0d1117; --ink:#f0f3f6; --muted:#9198a1; --accent:#d4ff3a; --accent2:#e2ff7a;
   --sans:"Segoe UI","Helvetica Neue",Arial,sans-serif; --mono:ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace; }
 .bg, .cover { fill:var(--bg); }
 .name { font-family:var(--sans); font-size:72px; font-weight:700; fill:var(--ink); }
