@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+<title id="t">Kukkadapu Sai Havish</title>
+<desc id="d">I build LLM tools that check their own work, and the backends underneath them. A row of five stages: question, plan, validate, compute, check.</desc>
+<style>
+svg { --bg:#0e0f12; --ink:#ecebe7; --muted:#9a9ca5; --line:#34363d; --pill:#191a1f; --accent:#f08a5d; --on-accent:#0e0f12;
+  --sans:"Segoe UI","Helvetica Neue",Arial,sans-serif; --mono:ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace; }
+.bg { fill:var(--bg); }
+.name { font-family:var(--sans); font-size:54px; font-weight:600; fill:var(--ink); }
+.line1 { font-family:var(--sans); font-size:24px; fill:var(--ink); }
+.line2 { font-family:var(--sans); font-size:18px; fill:var(--muted); }
+.mono { font-family:var(--mono); font-size:16px; }
+.pill { fill:var(--pill); stroke:var(--line); stroke-width:1.5; }
+.acc { fill:var(--accent); }
+.lbl { fill:var(--muted); }
+.on { fill:var(--on-accent); font-weight:600; }
+.wire { stroke:var(--line); stroke-width:1.5; }
+.pulse { stroke:var(--accent); stroke-width:2.5; stroke-linecap:round; stroke-dasharray:28 1200; animation:run 4.5s cubic-bezier(.45,0,.55,1) infinite; }
+@keyframes run { from { stroke-dashoffset:28; } to { stroke-dashoffset:-1152; } }
+@media (prefers-reduced-motion: reduce) { .pulse { animation:none; stroke-dasharray:none; opacity:0; } }
+</style>
+<rect class="bg" width="1280" height="320" rx="18"/>
+<text x="64" y="104" class="name">Kukkadapu Sai Havish</text>
+<text x="64" y="150" class="line1">I build LLM tools that check their own work, and the backends underneath them.</text>
+<text x="64" y="186" class="line2">Computer Science (AI and ML) at RV University, Bengaluru. Founder of KOSMOTECH.</text>
+<line x1="64" y1="256.0" x2="1216" y2="256.0" class="pulse"/>
+<rect x="64.0" y="236" width="150" height="40" rx="20" class="pill"/><text x="139.0" y="262" text-anchor="middle" class="mono lbl">question</text><line x1="214.0" y1="256.0" x2="314.5" y2="256.0" class="wire"/><rect x="314.5" y="236" width="150" height="40" rx="20" class="pill"/><text x="389.5" y="262" text-anchor="middle" class="mono lbl">plan</text><line x1="464.5" y1="256.0" x2="565.0" y2="256.0" class="wire"/><rect x="565.0" y="236" width="150" height="40" rx="20" class="pill"/><text x="640.0" y="262" text-anchor="middle" class="mono lbl">validate</text><line x1="715.0" y1="256.0" x2="815.5" y2="256.0" class="wire"/><rect x="815.5" y="236" width="150" height="40" rx="20" class="pill"/><text x="890.5" y="262" text-anchor="middle" class="mono lbl">compute</text><line x1="965.5" y1="256.0" x2="1066.0" y2="256.0" class="wire"/><rect x="1066.0" y="236" width="150" height="40" rx="20" class="acc"/><text x="1141.0" y="262" text-anchor="middle" class="mono on">check</text>
+</svg>
