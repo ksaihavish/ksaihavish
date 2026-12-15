@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 90" aria-hidden="true">
+<style>
+svg { --accent:#ff7b42; --accent2:#ffb36b; }
+.w1 { fill:var(--accent); opacity:.85; animation: drift 14s linear infinite; }
+.w2 { fill:var(--accent2); opacity:.45; animation: drift 22s linear infinite reverse; }
+@keyframes drift { from { transform:translateX(0); } to { transform:translateX(-1280px); } }
+@media (prefers-reduced-motion: reduce) { .w1, .w2 { animation:none; } }
+</style>
+<g transform="rotate(180 640.0 45.0)">
+<path class="w2" d="M0 56 Q80.0 42 160.0 56 T320.0 56 Q400.0 42 480.0 56 T640.0 56 Q720.0 42 800.0 56 T960.0 56 Q1040.0 42 1120.0 56 T1280.0 56 Q1360.0 42 1440.0 56 T1600.0 56 Q1680.0 42 1760.0 56 T1920.0 56 Q2000.0 42 2080.0 56 T2240.0 56 Q2320.0 42 2400.0 56 T2560.0 56 V400 H0 Z"/>
+<path class="w1" d="M0 66 Q106.7 56 213.3 66 T426.7 66 Q533.3 56 640.0 66 T853.3 66 Q960.0 56 1066.7 66 T1280.0 66 Q1386.7 56 1493.3 66 T1706.7 66 Q1813.3 56 1920.0 66 T2133.3 66 Q2240.0 56 2346.7 66 T2560.0 66 V400 H0 Z"/>
+</g>
+</svg>

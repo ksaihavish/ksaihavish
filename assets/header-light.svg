@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 330" role="img" aria-labelledby="t d">
+<title id="t">K Sai Havish</title>
+<desc id="d">Software Developer, Backend and AI Engineer, Full-Stack and Android Developer, Building KOSMOTECH.</desc>
+<style>
+svg { --bg:#f6f4ef; --ink:#16171b; --muted:#55575f; --accent:#d9541e; --accent2:#f2a65a;
+  --sans:"Segoe UI","Helvetica Neue",Arial,sans-serif; --mono:ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace; }
+.bg, .cover { fill:var(--bg); }
+.name { font-family:var(--sans); font-size:72px; font-weight:700; fill:var(--ink); }
+.type { font-family:var(--mono); font-size:28px; fill:var(--muted); }
+.caret { fill:var(--accent); animation: blink 1s step-end infinite; }
+@keyframes blink { 50% { opacity:0; } }
+.w1 { fill:var(--accent); opacity:.85; animation: drift 14s linear infinite; }
+.w2 { fill:var(--accent2); opacity:.45; animation: drift 22s linear infinite reverse; }
+@keyframes drift { from { transform:translateX(0); } to { transform:translateX(-1280px); } }
+
+.m0 { animation: m0 16.0s infinite; }
+@keyframes m0 {
+  0% { transform: translateX(0); animation-timing-function: step-end; }
+  0.000% { transform: translateX(0); animation-timing-function: steps(18, end); }
+  9.500% { transform: translateX(306px); animation-timing-function: step-end; }
+  19.500% { transform: translateX(306px); animation-timing-function: steps(18, end); }
+  24.000% { transform: translateX(0); }
+  100% { transform: translateX(0); } }
+.v0 { opacity: 0; animation: v0 16.0s step-end infinite; }
+@keyframes v0 { 0% { opacity: 0; } 0.000% { opacity: 1; } 25.000% { opacity: 0; } 100% { opacity: 0; } }
+.m1 { animation: m1 16.0s infinite; }
+@keyframes m1 {
+  0% { transform: translateX(0); animation-timing-function: step-end; }
+  25.000% { transform: translateX(0); animation-timing-function: steps(23, end); }
+  34.500% { transform: translateX(391px); animation-timing-function: step-end; }
+  44.500% { transform: translateX(391px); animation-timing-function: steps(23, end); }
+  49.000% { transform: translateX(0); }
+  100% { transform: translateX(0); } }
+.v1 { opacity: 0; animation: v1 16.0s step-end infinite; }
+@keyframes v1 { 0% { opacity: 0; } 25.000% { opacity: 1; } 50.000% { opacity: 0; } 100% { opacity: 0; } }
+.m2 { animation: m2 16.0s infinite; }
+@keyframes m2 {
+  0% { transform: translateX(0); animation-timing-function: step-end; }
+  50.000% { transform: translateX(0); animation-timing-function: steps(32, end); }
+  59.500% { transform: translateX(544px); animation-timing-function: step-end; }
+  69.500% { transform: translateX(544px); animation-timing-function: steps(32, end); }
+  74.000% { transform: translateX(0); }
+  100% { transform: translateX(0); } }
+.v2 { opacity: 0; animation: v2 16.0s step-end infinite; }
+@keyframes v2 { 0% { opacity: 0; } 50.000% { opacity: 1; } 75.000% { opacity: 0; } 100% { opacity: 0; } }
+.m3 { animation: m3 16.0s infinite; }
+@keyframes m3 {
+  0% { transform: translateX(0); animation-timing-function: step-end; }
+  75.000% { transform: translateX(0); animation-timing-function: steps(18, end); }
+  84.500% { transform: translateX(306px); animation-timing-function: step-end; }
+  94.500% { transform: translateX(306px); animation-timing-function: steps(18, end); }
+  99.000% { transform: translateX(0); }
+  100% { transform: translateX(0); } }
+.v3 { opacity: 0; animation: v3 16.0s step-end infinite; }
+@keyframes v3 { 0% { opacity: 0; } 75.000% { opacity: 1; } 100.000% { opacity: 0; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .m0, .m1, .m2, .m3, .v0, .v1, .v2, .v3, .caret, .w1, .w2 { animation: none; }
+  .v0 { opacity: 1; } .m0 { transform: translateX(306px); } }
+</style>
+<clipPath id="r"><rect width="1280" height="330" rx="20"/></clipPath>
+<g clip-path="url(#r)">
+<rect class="bg" width="1280" height="330"/>
+<path class="w2" d="M0 296 Q80.0 282 160.0 296 T320.0 296 Q400.0 282 480.0 296 T640.0 296 Q720.0 282 800.0 296 T960.0 296 Q1040.0 282 1120.0 296 T1280.0 296 Q1360.0 282 1440.0 296 T1600.0 296 Q1680.0 282 1760.0 296 T1920.0 296 Q2000.0 282 2080.0 296 T2240.0 296 Q2320.0 282 2400.0 296 T2560.0 296 V400 H0 Z"/>
+<path class="w1" d="M0 306 Q106.7 296 213.3 306 T426.7 306 Q533.3 296 640.0 306 T853.3 306 Q960.0 296 1066.7 306 T1280.0 306 Q1386.7 296 1493.3 306 T1706.7 306 Q1813.3 296 1920.0 306 T2133.3 306 Q2240.0 296 2346.7 306 T2560.0 306 V400 H0 Z"/>
+<text x="640.0" y="128" text-anchor="middle" class="name">K Sai Havish</text>
+<g class="v0">
+  <text x="487.0" y="205" textLength="306" lengthAdjust="spacingAndGlyphs" class="type">Software Developer</text>
+  <g class="m0"><rect x="487.0" y="175" width="314" height="40" class="cover"/><rect x="488.0" y="179" width="3" height="32" class="caret"/></g>
+</g><g class="v1">
+  <text x="444.5" y="205" textLength="391" lengthAdjust="spacingAndGlyphs" class="type">Backend and AI Engineer</text>
+  <g class="m1"><rect x="444.5" y="175" width="399" height="40" class="cover"/><rect x="445.5" y="179" width="3" height="32" class="caret"/></g>
+</g><g class="v2">
+  <text x="368.0" y="205" textLength="544" lengthAdjust="spacingAndGlyphs" class="type">Full-Stack and Android Developer</text>
+  <g class="m2"><rect x="368.0" y="175" width="552" height="40" class="cover"/><rect x="369.0" y="179" width="3" height="32" class="caret"/></g>
+</g><g class="v3">
+  <text x="487.0" y="205" textLength="306" lengthAdjust="spacingAndGlyphs" class="type">Building KOSMOTECH</text>
+  <g class="m3"><rect x="487.0" y="175" width="314" height="40" class="cover"/><rect x="488.0" y="179" width="3" height="32" class="caret"/></g>
+</g>
+</g>
+</svg>
